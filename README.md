@@ -1,2 +1,5 @@
-# shanquee
-My personal repository
+# About me
+
+### Undergraduate Student
+### Atmospheric Physics
+### Earth Science
